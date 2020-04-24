@@ -4,7 +4,7 @@
 
 ## Aaron's Hours for the Whole Year: 95.5 Hours
 
-## Vince's Hours for the Whole Year: 
+## Vince's Hours for the Whole Year: 92 Hours
 
 ## Total Hours of Work on the Project: 
 
