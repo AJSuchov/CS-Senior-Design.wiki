@@ -11,6 +11,6 @@
 ### Aarons Justification:
 
 
-###Vince's Timesheet Justification
+### Vince's Timesheet Justification
 
 During the spring semester I spent an abundance of time working on the app. I designed the UI of the app with different embedded tools built in. The main tools were the QR code generator and scanner. I also took AJ's backend code and directly implemented it with my UI. Additionally, I spent a lot of time making the UI dynamic. Hence, why it can change the look per the resolution of the device. The abundance of my time was 
