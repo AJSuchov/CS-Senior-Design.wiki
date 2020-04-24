@@ -6,10 +6,11 @@
 
 ## Vince's Hours for the Whole Year: 94 Hours
 
-## Total Hours of Work on the Project: 
+## Total Hours of Work on the Project: 189.5
 
 ### Aarons Justification:
 
+The fall and spring semesters were different with what was worked on. A large majority of the fall semester was spent on creating the documentation and planning the project. Most of the time I spent in the fall semester was on the creating the documents that were requested as well as creating the design diagrams. This also incorporated some research into methods of wanting to use to create this project though I mainly researched the backend while Vince worked on researching the front end. For the spring semester, most of my time was spent on creating the backend for Vince to implement into the front end. I also spent sometime cleaning up and creating required documents as well as working with Vince on the design of the poster. A large portion of my time was spent working on the AWS server though as configuring and trying to make sure the privileges were correct and reachable by an emulator. This was also after my attempts to use the Raspberry Pi failed which also took a few hours to set up. I also set the ground work for the SQLite server that can be created on the Android device itself and Vince was able to implement this with his UI to create the Dive Log portion.
 
 ### Vince's Time sheet Justification
 
